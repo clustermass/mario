@@ -1,0 +1,72 @@
+.admin {min-height: 100svh; background: #f2f8f4; --width: min(92%, 1090px); font-size: 15px}
+.admin h1 {font-size: 30px; margin: 0; letter-spacing: -.035em}
+.admin h2 {font-size: 24px; letter-spacing: -.03em}
+.admin button, .toolbar a, .site-link {display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; border-radius: 10px; font-weight: 580}
+.admin .btn {padding: 12px 21px; font-size: 15px; min-height: 44px}
+.admin .btn:disabled {transform: none}
+.admin label {display: grid; gap: 7px; font-size: 14px; font-weight: 600; min-width: 0}
+.admin small {font-size: 13px; color: #577267; font-weight: 450}
+.admin input, .admin textarea, .admin select {width: 100%; min-width: 0; border-radius: 10px; padding: 10px 12px; border: 1px solid #cadbd3; background: white; font-size: 16px; line-height: 1.4; font-weight: 430; scroll-margin-top: 130px}
+.admin textarea {resize: vertical}
+.admin :is(input,textarea,select):focus {outline: 2px solid #83c8a9; border-color: transparent}
+.admin [role="alert"] {color: #942312; background: #ffede7; padding: 10px 15px; border-radius: 8px; font-size: 14px}
+.admin-bar, .admin-tools>div, .admin-layout {width: var(--width); margin-inline: auto}
+.admin-bar, .toolbar, .admin-tools>div, .panel-title, .ordering, .save-group {display: flex; align-items: center; justify-content: space-between; gap: 16px}
+.admin-bar {padding: 16px 0}
+.admin-bar .brand {font-size: 20px}
+.admin-bar .brand img {width: 40px}
+.admin-tools {position: sticky; top: 0; background: white; box-shadow: 0 2px 14px #183b2810; z-index: 2; padding: 11px 0}
+.admin-tools p {width: var(--width); margin: 8px auto 0}
+.admin-tools select, .admin .mobile-add {display: none}
+.save-group span {font-size: 14px; color: var(--deep)}
+.admin-layout {display: grid; grid-template-columns: 237px 1fr; gap: 28px; padding-block: 30px 75px}
+.admin aside {display: grid; gap: 7px; position: sticky; top: 92px; align-self: start; max-height: calc(100svh - 112px); overflow: auto}
+.admin aside button {justify-content: flex-start; padding: 13px 15px; overflow-wrap: anywhere; text-align: left}
+.admin aside [aria-current], .admin aside button:hover, .ordering button:hover, .visibility.shown {background: #dff2e6; color: var(--deep)}
+.admin .ordering {gap: 5px; margin-left: auto; align-self: end}
+.ordering button {width: 38px}
+.ordering .danger {color: #ae3721}
+.admin form, .admin fieldset {min-width: 0; border: 0; padding: 0; margin: 0}
+.admin fieldset, .panel {display: grid; gap: 21px}
+.panel {background: white; padding: 26px; box-shadow: 0 3px 17px #183b2809; border-radius: 20px; border: 1px solid #e0ebe5; min-width: 0}
+.panel-title {min-width: 0}
+.panel-heading {margin-top: 10px}
+.panel-heading p {font-size: 14px; margin-top: 6px}
+.admin .visibility {flex-shrink: 0; padding-inline: 12px; font-size: 14px; background-color: #f4eee6}
+.admin .visibility.shown {background: #dff2e6}
+.pair, .price-fields {display: grid; grid-template-columns: 1fr 1fr; gap: 16px}
+.price-fields {grid-template-columns: 1fr 1.2fr 1fr}
+.admin .picture {position: relative; cursor: pointer; padding: 12px; background: #f5f8f6; display: flex; gap: 14px; align-items: center; border-radius: 13px}
+.picture img {width: 86px; height: 78px; object-fit: cover; border-radius: 8px}
+.picture input {cursor: pointer; position: absolute; inset: 0; opacity: 0}
+.picture:focus-within {outline: 2px solid var(--green)}
+.picture strong {display: block; color: var(--green); margin: 6px 0}
+.admin .expand {font-size: 19px; letter-spacing: -.02em; text-align: left; gap: 14px; overflow-wrap: anywhere; min-width: 0}
+.expand img {width: 64px; height: 55px; object-fit: cover; border-radius: 10px}
+.expand[aria-expanded=true] svg {transform: rotate(180deg)}
+.add-section, .site-link, .toolbar a {color: var(--deep)}
+.add-item, .mobile-add {padding: 15px; color: var(--deep); border: 1px dashed var(--green)}
+.login {display: grid; align-items: center; justify-items: center; padding: 20px}
+.login form {width: min(100%, 410px); padding: 32px; gap: 25px}
+.site-link {justify-self: start}
+@media (max-width: 900px) {
+  .admin aside, .admin .add-section, .save-group span {display: none}
+  .admin-layout {display: block; padding-top: 16px}
+  .admin-tools select, .admin .mobile-add {display: flex}
+  .admin-tools select {max-width: 400px}
+}
+@media (max-width: 670px) {
+  .admin-bar .brand {display: none}
+  .toolbar {width: 100%}
+  .admin-bar {padding: 6px 0}
+  .pair {grid-template-columns: 1fr}
+  .panel, .login form {padding: 18px; gap: 16px}
+  .admin-tools>div, .panel-title, .price-fields {gap: 8px}
+  .admin .btn {padding-inline: 12px}
+  .admin .expand {font-size: 16px; gap: 8px}
+  .admin .expand img {display: none}
+  .admin .price-fields input {font-size: 16px; padding-inline: 5px}
+  .admin label {font-size: 13px}
+  .admin h2 {font-size: 21px}
+  .admin .visibility {padding-inline: 8px; font-size: 13px}
+}

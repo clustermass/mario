@@ -1,0 +1,8 @@
+.node/
+node_modules/
+dist/
+data/
+admin-password.txt
+.env*
+*.log
+.playwright/
